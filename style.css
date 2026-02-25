@@ -1,0 +1,104 @@
+/* ===== Переменные темы ===== */
+:root {
+    --bg: #f3f6fb;
+    --card-bg: #ffffff;
+    --text: #222;
+    --border: #ccc;
+    --answer-bg: #f9f9f9;
+    --answer-hover: #eee;
+
+    --correct-bg: #c8f7c5;
+    --correct-border: #2ecc71;
+
+    --wrong-bg: #f7c5c5;
+    --wrong-border: #e74c3c;
+}
+
+/* ===== Тёмная тема ===== */
+body.dark-theme {
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --text: #e5e7eb;
+    --border: #475569;
+    --answer-bg: #334155;
+    --answer-hover: #475569;
+
+    --correct-bg: #14532d;
+    --correct-border: #22c55e;
+
+    --wrong-bg: #7f1d1d;
+    --wrong-border: #ef4444;
+}
+
+/* ===== Общие стили ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background 0.3s, color 0.3s;
+}
+
+.game {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: background 0.3s;
+}
+
+.numbers {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.answer {
+    padding: 12px;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    background: var(--answer-bg);
+    transition: 0.2s;
+}
+
+.answer:hover {
+    background: var(--answer-hover);
+}
+
+.answer.correct {
+    background: var(--correct-bg);
+    border-color: var(--correct-border);
+}
+
+.answer.wrong {
+    background: var(--wrong-bg);
+    border-color: var(--wrong-border);
+}
+
+.result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
